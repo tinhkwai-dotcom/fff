@@ -1,0 +1,107 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/tinhkwai-dotcom/11/ac4743b9f3393570701bffd9d3ba079f554a4278/77")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "TBoy Roblox",
+         Animation = "Youtube: TBoy Roblox"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=83190276951914",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Ink Game Script Tab
+     local Tab1o = MakeTab({Name = "Ink Game Script"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "Ink Game Script V1",
+    Callback = function()
+	  local Settings = {
+  JoinTeam = "Pirates"; -- Pirates/Marines
+  Translator = true; -- true/false
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ScripterVaz/InkGameAzure/main/Protected_7974105512464815.lua.txt"))()(Settings)
+  end
+  })
+AddButton(Tab1o, {
+     Name = "Ink Game Script V2",
+    Callback = function()
+	  local Settings = {
+  JoinTeam = "Pirates"; -- Pirates/Marines
+  Translator = true; -- true/false
+}
+
+loadstring(game:HttpGet('https://raw.githubusercontent.com/tinhkwai-dotcom/1111/9e7e2d5beaa07b8734369101d81a671353f80a96/12'))()(Settings)
+  end
+  })
+AddButton(Tab1o, {
+     Name = "Ink Game Script V3",
+    Callback = function()
+	  local Settings = {
+  JoinTeam = "Pirates"; -- Pirates/Marines
+  Translator = true; -- true/false
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TexRBLX/Roblox-stuff/refs/heads/main/ink-game/script.lua"))()(Settings)
+  end
+  })
+------ GROW A GARDEN Script Tab
+     local Tab1o = MakeTab({Name = "Grow A Garden"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "Grow A Garden V1",
+    Callback = function()
+	  local Settings = {
+  JoinTeam = "Pirates"; -- Pirates/Marines
+  Translator = true; -- true/false
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ScripterVaz/InkGameAzure/main/Protected_7974105512464815.lua.txt"))()(Settings)
+  end
+  })
+AddButton(Tab1o, {
+     Name = "Grow A Garden V2",
+    Callback = function()
+	  local Settings = {
+  JoinTeam = "Pirates"; -- Pirates/Marines
+  Translator = true; -- true/false
+}
+
+loadstring(game:HttpGet('https://raw.githubusercontent.com/lebumbum/leyield/refs/heads/main/inkgame'))()(Settings)
+  end
+  })
+AddButton(Tab1o, {
+     Name = "Grow A Garden V3",
+    Callback = function()
+	  local Settings = {
+  JoinTeam = "Pirates"; -- Pirates/Marines
+  Translator = true; -- true/false
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TexRBLX/Roblox-stuff/refs/heads/main/ink-game/script.lua"))()(Settings)
+  end
+  })
